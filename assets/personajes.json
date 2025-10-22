@@ -1,0 +1,107 @@
+[
+  {
+    "imagen_perfil": "assets/img/TonyStark.png",
+    "imagen_heroe": "assets/img/ironman.png",
+    "nombre_heroe": "Iron Man",
+    "identidad_secreta": "Tony Stark",
+    "descripcion": "A genius billionaire who fights evil using advanced technology."
+  },
+  {
+    "imagen_perfil": "assets/img/PeterParker.png",
+    "imagen_heroe": "assets/img/spiderman.png",
+    "nombre_heroe": "Spider-Man",
+    "identidad_secreta": "Peter Parker",
+    "descripcion": "A young hero with spider-like abilities who protects New York City."
+  },
+  {
+    "imagen_perfil": "assets/img/StevenRoger.png",
+    "imagen_heroe": "assets/img/capitanAmerica.png",
+    "nombre_heroe": "Captain America",
+    "identidad_secreta": "Steve Rogers",
+    "descripcion": "A super-soldier who stands for justice and freedom."
+  },
+  {
+    "imagen_perfil": "assets/img/brus banner.png",
+    "imagen_heroe": "assets/img/hulk.png",
+    "nombre_heroe": "Hulk",
+    "identidad_secreta": "Bruce Banner",
+    "descripcion": "A scientist who transforms into a green giant with incredible strength."
+  },
+  {
+    "imagen_perfil": "assets/img/thor2.png",
+    "imagen_heroe": "assets/img/thor.png",
+    "nombre_heroe": "Thor",
+    "identidad_secreta": "Thor Odinson",
+    "descripcion": "The God of Thunder who wields his powerful hammer, Mjölnir."
+  },
+  {
+    "imagen_perfil": "assets/img/natasha.png",
+    "imagen_heroe": "assets/img/blackwidow.png",
+    "nombre_heroe": "Black Widow",
+    "identidad_secreta": "Natasha Romanoff",
+    "descripcion": "A former spy and skilled fighter who works with the Avengers."
+  },
+  {
+    "imagen_perfil": "assets/img/brush.png",
+    "imagen_heroe": "assets/img/batman.png",
+    "nombre_heroe": "Batman",
+    "identidad_secreta": "Bruce Wayne",
+    "descripcion": "A billionaire vigilante who fights crime in Gotham City."
+  },
+  {
+    "imagen_perfil": "assets/img/Clark.png",
+    "imagen_heroe": "assets/img/superman.png",
+    "nombre_heroe": "Superman",
+    "identidad_secreta": "Clark Kent",
+    "descripcion": "An alien from Krypton who protects Earth with superhuman powers."
+  },
+  {
+    "imagen_perfil": "assets/img/diana.png",
+    "imagen_heroe": "assets/img/mujermaravilla.png",
+    "nombre_heroe": "Wonder Woman",
+    "identidad_secreta": "Diana Prince",
+    "descripcion": "An Amazon warrior princess with super strength and courage."
+  },
+  {
+    "imagen_perfil": "assets/img/barry.png",
+    "imagen_heroe": "assets/img/flash.png",
+    "nombre_heroe": "Flash",
+    "identidad_secreta": "Barry Allen",
+    "descripcion": "The fastest man alive who uses his speed to save people."
+  },
+  {
+    "imagen_heroe": "assets/img/arthur.png",
+    "imagen_perfil": "assets/img/acuaman.png",
+    "nombre_heroe": "Aquaman",
+    "identidad_secreta": "Arthur Curry",
+    "descripcion": "Rey de Atlantis con la habilidad de comunicarse con la vida marina y fuerza sobrehumana."
+  },
+  {
+    "imagen_heroe": "assets/img/panther.png",
+    "imagen_perfil": "assets/img/TChala.png",
+    "nombre_heroe": "Black Panther",
+    "identidad_secreta": "T'Challa",
+    "descripcion": "Rey de Wakanda, guerrero experto con tecnología avanzada y habilidades sobrehumanas otorgadas por la hierba en forma de pantera."
+  },
+  {
+    "imagen_heroe": "assets/img/linterna.png",
+    "imagen_perfil": "assets/img/jordan.png",
+    "nombre_heroe": "Green Lantern",
+    "identidad_secreta": "Hal Jordan",
+    "descripcion": "Miembro de la Fuerza de Tarea Intergaláctica con un anillo de poder capaz de materializar cualquier cosa que imagine."
+  },
+  {
+    "imagen_heroe": "assets/img/deapool.png",
+    "imagen_perfil": "assets/img/jade.png",
+    "nombre_heroe": "Deadpool",
+    "identidad_secreta": "Wade Wilson",
+    "descripcion": "Mercenario bocazas con habilidades de regeneración sobrehumana y experto en combate cuerpo a cuerpo."
+  },
+  {
+    "imagen_heroe": "assets/img/cyborg.png",
+    "imagen_perfil": "assets/img/victor.png",
+    "nombre_heroe": "Cyborg",
+    "identidad_secreta": "Victor Stone",
+    "descripcion": "Héroe mitad humano mitad máquina, experto en tecnología avanzada y miembro de la Liga de la Justicia."
+  }
+]
